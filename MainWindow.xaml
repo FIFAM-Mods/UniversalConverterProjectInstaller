@@ -374,6 +374,14 @@
                             <ComboBoxItem>
                                 <StackPanel Orientation="Horizontal">
                                     <Border BorderThickness="1" Margin="0,0,5,0" BorderBrush="#FFB0B0B0" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                        <Image Source="flags/rom.png" Width="24" Stretch="UniformToFill"/>
+                                    </Border>
+                                    <TextBlock Text="Română"/>
+                                </StackPanel>
+                            </ComboBoxItem>
+                            <ComboBoxItem>
+                                <StackPanel Orientation="Horizontal">
+                                    <Border BorderThickness="1" Margin="0,0,5,0" BorderBrush="#FFB0B0B0" HorizontalAlignment="Left" VerticalAlignment="Center">
                                         <Image Source="flags/tur.png" Width="24" Stretch="UniformToFill"/>
                                     </Border>
                                     <TextBlock Text="Türkçe"/>

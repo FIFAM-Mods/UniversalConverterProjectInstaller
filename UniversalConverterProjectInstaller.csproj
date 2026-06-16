@@ -235,5 +235,8 @@
     <Resource Include="flags\eng_uk.png" />
     <Resource Include="flags\eng_us.png" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="flags\rom.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

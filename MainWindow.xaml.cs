@@ -1389,24 +1389,26 @@ namespace UniversalConverterProjectInstaller
                                 targetLang = "spa";
                             else if (gameLanguage == 9)
                                 targetLang = "pol";
-                            else if (gameLanguage == 12)
-                                targetLang = "rus";
                             else if (gameLanguage == 13)
+                                targetLang = "rus";
+                            else if (gameLanguage == 14)
                                 targetLang = "ukr";
                             else if (gameLanguage == 10)
                                 targetLang = "por";
                             else if (gameLanguage == 0)
                                 targetLang = "cze";
-                            else if (gameLanguage == 11)
+                            else if (gameLanguage == 12)
                                 targetLang = "tur";
                             else if (gameLanguage == 8)
                                 targetLang = "hun";
-                            else if (gameLanguage == 15)
+                            else if (gameLanguage == 11)
+                                targetLang = "rom";
+                            else if (gameLanguage == 16)
                             {
                                 targetLang = "chi";
                                 targetCurrency = "USD";
                             }
-                            else if (gameLanguage == 14)
+                            else if (gameLanguage == 15)
                             {
                                 targetLang = "kor";
                                 targetCurrency = "USD";
